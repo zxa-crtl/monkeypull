@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797111144|177614046';
+const CACHE_VERSION = '1797140581|20715993';
 /** @type {string} */
 const CACHE_PREFIX = 'Monkey Pull-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
